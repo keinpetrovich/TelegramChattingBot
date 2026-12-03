@@ -1,0 +1,25 @@
+{
+  "name": "talentchater-bot",
+  "version": "1.0.0",
+  "description": "TalentChater - a Telegram AI chat partner powered by Claude",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=23.6"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env src/bot.ts",
+    "dev": "node --watch --env-file-if-exists=.env src/bot.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test test/"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.14.0",
+    "grammy": "^1.48.0",
+    "mongodb": "^7.9.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2"
+  }
+}
